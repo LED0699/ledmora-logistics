@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LEDMORA LOGISTICS S.A. de C.V.</title>
+    <style>
+        /* Estilos Generales */
+        :root {
+            --primary-color: #003366;
+            --secondary-color: #0066cc;
+            --accent-color: #ff9900;
+            --text-color: #333;
+            --bg-color: #f4f4f9;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            line-height: 1.6;
+        }
+
+        /* Navegación */
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        nav h1 {
+            margin: 0;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: var(--accent-color);
+        }
+
+        /* Secciones */
+        section {
+            padding: 100px 20px 60px; /* Padding top alto para compensar el header fijo */
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        h2 {
+            color: var(--primary-color);
+            border-bottom: 3px solid var(--accent-color);
+            display: inline-block;
+            padding-bottom: 5px;
+            margin-bottom: 30px;
+        }
+
+        /* Inicio */
+        #inicio {
+            text-align: center;
+            padding-top: 150px;
+            min-height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        #inicio h2 {
+            font-size: 2.5rem;
+            border: none;
+            margin-bottom: 10px;
+        }
+
+        #inicio p {
+            font-size: 1.2rem;
+            max-width: 800px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-color);
+            color: white;
+            padding: 10px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            margin-top: 20px;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #e68a00;
+        }
+
+        /* Tarjetas (Servicios y Valores) */
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            border-top: 4px solid var(--secondary-color);
+        }
+
+        .card h3 {
+            color: var(--secondary-color);
+            margin-top: 0;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary-color);
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h1>LEDMORA LOGISTICS</h1>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="inicio">
+        <h2>LEDMORA LOGISTICS S.A. de C.V.</h2>
+        <p>Especialistas en transporte de carga y logística internacional operando en el corredor Tijuana - San Diego.</p>
+        <a href="#contacto" class="btn">Cotiza tu envío</a>
+    </section>
+
+    <section id="servicios">
+        <h2>Nuestros Servicios</h2>
+        <p>Brindamos soluciones logísticas que reducen costos operativos y maximizan tu competitividad en el mercado binacional.</p>
+        <div class="grid-container">
+            <div class="card">
+                <h3>Cruce Transfronterizo</h3>
+                <p>Operación ágil y segura a través de los cruces de El Chaparral y Otay.</p>
+            </div>
+            <div class="card">
+                <h3>Manufactura Electrónica</h3>
+                <p>Atención especializada para plantas maquiladoras en las zonas de Otay y El Florido.</p>
+            </div>
+            <div class="card">
+                <h3>Industria Médica & Retail</h3>
+                <p>Servicio confiable para proveedores médicos, comercio importador y retail fronterizo.</p>
+            </div>
+            <div class="card">
+                <h3>Monitoreo Continuo</h3>
+                <p>Rastreo satelital GPS en todas nuestras unidades para la seguridad de tu mercancía[cite: 1].</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="nosotros">
+        <h2>Nosotros</h2>
+        <div class="card" style="margin-bottom: 20px;">
+            <h3>Misión</h3>
+            <p>Transportar mercancías de manera segura, puntual y eficiente en el corredor transfronterizo Tijuana-San Diego, ofreciendo a nuestros clientes soluciones logísticas que reduzcan sus costos operativos y maximicen su competitividad en el mercado binacional.</p>
+        </div>
+        <div class="card" style="margin-bottom: 30px;">
+            <h3>Visión</h3>
+            <p>Para 2028, consolidarnos como la empresa de logística transfronteriza de mayor confianza en Baja California, con una flota de 15 unidades, operaciones en 3 cruces fronterizos y contratos con al menos 20 empresas de manufactura electrónica de la región.</p>
+        </div>
+        
+        <h3>Nuestros Valores</h3>
+        <div class="grid-container">
+            <div class="card">
+                <h3>Puntualidad</h3>
+                <p>Cumplimiento de tiempos de entrega comprometidos.</p>
+            </div>
+            <div class="card">
+                <h3>Confiabilidad</h3>
+                <p>Manejo seguro de la mercancía del cliente.</p>
+            </div>
+            <div class="card">
+                <h3>Eficiencia</h3>
+                <p>Optimización de rutas para reducir costos.</p>
+            </div>
+            <div class="card">
+                <h3>Transparencia</h3>
+                <p>Comunicación clara de costos y tiempos.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto">
+        <h2>Contacto</h2>
+        <p>Estamos listos para ser tu socio estratégico en logística transfronteriza.</p>
+        <div class="card">
+            <p><strong>Sede Principal:</strong> Tijuana, Baja California, México.</p>
+            <p><strong>Tamaño de operación:</strong> Flota de 6 camiones listos para atender tus necesidades.</p>
+            <p><strong>Email:</strong> 00817247@RED.UNID.com <em></em></p>
+            <p><strong>Teléfono:</strong> +52 (664) LEDMORA <em></em></p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 LEDMORA LOGISTICS S.A. de C.V. - Proyecto Final Ingenieria Financiera.</p>
+    </footer>
+
+</body>
+</html>
